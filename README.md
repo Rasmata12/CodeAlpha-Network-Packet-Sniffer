@@ -196,4 +196,6 @@ LinkedIn: https://linkedin.com/in/rasmata-kabré-555b34387
 
 ## License
 
-This project is licensed under the MIT License.
+## License
+
+This project is intended for educational purposes only.
