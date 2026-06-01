@@ -187,10 +187,10 @@ Unauthorized packet sniffing is illegal in most jurisdictions and is a violation
 
 ## Author
 
-Your Name
+KABRE Rasmata
 CodeAlpha Cybersecurity Internship
-GitHub: https://github.com/YOUR_USERNAME
-LinkedIn: https://linkedin.com/in/YOUR_PROFILE
+GitHub: https://github.com/Rasmata
+LinkedIn: https://linkedin.com/in/rasmata-kabré-555b34387
 
 ---
 
